@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:3000/mensagens";
+const API_URL = "https://zombieback-production.up.railway.app/mensagens";
 
 const listaMensagens = document.querySelector("#lista-mensagens");
 const detalhesMensagem = document.querySelector("#detalhes-mensagem");
