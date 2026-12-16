@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <title>Administração | Zombie Devs</title>
+
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="admin-layout">
+      <!-- MENU LATERAL -->
+      <aside class="sidebar">
+        <a href="../index.html" class="logo">
+          <span class="logo-icon">Z</span>
+
+          <span> Zombie<span class="green">Devs</span> </span>
+        </a>
+
+        <nav class="sidebar-section">
+          <a href="#mensagens" class="nav-link active"> Mensagens </a>
+        </nav>
+
+        <div class="sidebar-footer">Administração</div>
+      </aside>
+
+      <!-- CONTEÚDO PRINCIPAL -->
+      <main class="main-content">
+        <!-- CABEÇALHO -->
+        <header class="topbar">
+          <div>
+            <h1>Painel administrativo</h1>
+            <p>Gerenciamento de contatos</p>
+          </div>
+
+          <button class="refresh-button" id="atualizar" type="button">
+            Atualizar
+          </button>
+        </header>
+
+        <!-- ESTATÍSTICAS -->
+        <section class="stats">
+          <article class="stat-card">
+            <span class="stat-title"> Total de mensagens </span>
+
+            <strong id="total-mensagens">0</strong>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-title"> Último contato recebido </span>
+
+            <strong id="ultima-atualizacao"> Nenhum contato </strong>
+          </article>
+        </section>
+
+        <!-- MENSAGENS -->
+        <section class="messages-section" id="mensagens">
+          <div class="section-heading">
+            <h2>Mensagens recebidas</h2>
+
+            <span class="message-count" id="contador"> 0 mensagens </span>
+          </div>
+
+          <div class="messages-layout">
+            <!-- LISTA DE CONTATOS -->
+            <div class="messages-list" id="lista-mensagens">
+              <div class="empty-state">
+                <p>Carregando mensagens...</p>
+              </div>
+            </div>
+
+            <!-- DETALHES DO CONTATO -->
+            <article class="message-details" id="detalhes-mensagem">
+              <div class="details-empty">
+                <h3>Nenhuma mensagem selecionada</h3>
+
+                <p>Selecione um contato para visualizar os dados.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- AVISOS -->
+          <p
+            class="feedback"
+            id="feedback"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
